@@ -1,0 +1,5 @@
+viirs-snpp_*.csv
+*.env
+__pycache__/
+data/sens/
+data/log_*.txt
