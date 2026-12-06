@@ -72,14 +72,14 @@ fig.tight_layout(); fig.savefig(D / "gambar3_peta_prioritas_v9.png", dpi=300)
 # Gambar 4: alur sistem
 fig, ax = plt.subplots(figsize=(6.3, 1.45)); ax.axis("off"); ax.set_xlim(0, 10); ax.set_ylim(-0.1, 2.3)
 boxes = [(0.05, "Masukan|CSV FIRMS VIIRS|PEATMAP|geoBoundaries"), (2.05, "Praproses|saring tipe & keyakinan|saring sumber statis|sel 0,01° × sel-hari"),
-         (4.05, "Peringkat|riwayat / gabungan|(tanpa pelatihan|model)"), (6.05, "Uji lintas tahun|rolling-origin|tangkapan, recall,|bootstrap mingguan"),
+         (4.05, "Peringkat|riwayat (utama)|+ 3 pembanding|(tanpa pelatihan|model)"), (6.05, "Uji lintas tahun|rolling-origin|tangkapan, recall,|bootstrap mingguan"),
          (8.05, "Keluaran|CSV, GeoJSON, KML|peta & tabel provinsi|→ BPBD, MPA")]
 boxes = [(x, t.replace("|", chr(10))) for x, t in boxes]
 for x, t in boxes:
     ax.add_patch(plt.Rectangle((x, 0.35), 1.85, 1.9, fc="#eef4fc", ec=BLUE, lw=0.8))
     ax.text(x + 0.925, 1.3, t, ha="center", va="center", fontsize=6.6)
 for x in (1.9, 3.9, 5.9, 7.9):
-    ax.annotate("", xy=(x + 0.15, 1.3), xytext=(x, 1.3), arrowprops=dict(arrowstyle="->", color=INK2, lw=0.9))
-ax.text(5, 0.05, "Diulang tiap tahun dengan menambah berkas FIRMS tahun terakhir (sekitar 1,5 menit di laptop)", ha="center", fontsize=6.5, color=INK2)
+    ax.annotate("", xy=(x + 0.15, 1.3), xytext=(x, 1.3), arrowprops=dict(arrowstyle="-|>", color=INK2, lw=1.0, mutation_scale=9, shrinkA=0, shrinkB=0))
+ax.text(5, 0.05, "Diulang tiap tahun dengan menambah berkas FIRMS tahun terakhir (sekitar 3 menit di laptop)", ha="center", fontsize=6.5, color=INK2)
 fig.tight_layout(); fig.savefig(D / "gambar4_alur_sistem_v9.png", dpi=300)
 print("ok")
