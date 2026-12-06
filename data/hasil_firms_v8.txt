@@ -1,0 +1,48 @@
+Luas gambut 149,279 km2 (~120,463 sel); k: 1%=1,205, 5%=6,023, 10%=12,046
+2021: sumber statis disaring 1 sel; sel terbakar uji 1,721; sel-hari 2,985; sel tahun lalu 1,508 (1.25% luas): tangkap 16.9% vs riwayat pada k sama 13.2%; selisih riwayat-tahun lalu pada k sama CI95 -5.2 s.d. -2.9 poin; sel berriwayat 14.2% luas; porsi di sel tanpa riwayat 48.5%; top10 5/10, top100 46/100
+   1% luas RECALL SEL: riwayat 8.9% | gabungan 11.2% | tahun lalu 11.2%; lift riwayat (sel-hari) 13.0 [pemecah seri acak: rata-rata 13.0%, 13.0%-13.0%]
+   1% luas: riwayat 13.0% | gabungan 14.0% | spasial 3x3 2.0% | tahun lalu (luas nyata 1.0%) 14.0% [CI95 riwayat 11.3%-16.2%; gabungan 12.1%-17.8%; selisih gabungan-riwayat +0.2 s.d. +2.4 poin; blok mingguan]
+   5% luas RECALL SEL: riwayat 16.6% | gabungan 21.3% | tahun lalu 14.1%; lift riwayat (sel-hari) 4.4
+   5% luas: riwayat 22.1% | gabungan 25.8% | spasial 3x3 17.0% | tahun lalu (luas nyata 1.3%) 16.9%
+   10% luas RECALL SEL: riwayat 33.5% | gabungan 35.2% | tahun lalu 14.1%; lift riwayat (sel-hari) 4.0 [pemecah seri acak: rata-rata 39.2%, 38.3%-40.3%]
+   10% luas: riwayat 40.3% | gabungan 40.9% | spasial 3x3 36.8% | tahun lalu (luas nyata 1.3%) 16.9% [CI95 riwayat 35.7%-43.9%; gabungan 37.3%-44.1%; selisih gabungan-riwayat -0.4 s.d. +2.3 poin; blok mingguan]
+2022: sumber statis disaring 4 sel; sel terbakar uji 1,297; sel-hari 2,663; sel tahun lalu 1,718 (1.43% luas): tangkap 38.8% vs riwayat pada k sama 29.9%; selisih riwayat-tahun lalu pada k sama CI95 -11.7 s.d. -6.6 poin; sel berriwayat 15.0% luas; porsi di sel tanpa riwayat 36.0%; top10 8/10, top100 55/100
+   1% luas RECALL SEL: riwayat 20.2% | gabungan 20.7% | tahun lalu 20.7%; lift riwayat (sel-hari) 29.5 [pemecah seri acak: rata-rata 29.5%, 29.5%-29.5%]
+   1% luas: riwayat 29.5% | gabungan 34.9% | spasial 3x3 5.6% | tahun lalu (luas nyata 1.0%) 34.9% [CI95 riwayat 23.9%-33.1%; gabungan 28.4%-39.1%; selisih gabungan-riwayat +2.6 s.d. +8.3 poin; blok mingguan]
+   5% luas RECALL SEL: riwayat 26.6% | gabungan 33.6% | tahun lalu 25.5%; lift riwayat (sel-hari) 7.3
+   5% luas: riwayat 36.5% | gabungan 47.0% | spasial 3x3 24.2% | tahun lalu (luas nyata 1.4%) 38.8%
+   10% luas RECALL SEL: riwayat 37.8% | gabungan 41.3% | tahun lalu 25.5%; lift riwayat (sel-hari) 4.7 [pemecah seri acak: rata-rata 48.2%, 47.4%-49.6%]
+   10% luas: riwayat 47.4% | gabungan 53.8% | spasial 3x3 45.4% | tahun lalu (luas nyata 1.4%) 38.8% [CI95 riwayat 40.4%-51.6%; gabungan 45.8%-58.3%; selisih gabungan-riwayat +4.7 s.d. +8.4 poin; blok mingguan]
+2023: sumber statis disaring 5 sel; sel terbakar uji 7,515; sel-hari 19,588; sel tahun lalu 1,296 (1.08% luas): tangkap 7.8% vs riwayat pada k sama 8.7%; selisih riwayat-tahun lalu pada k sama CI95 +0.1 s.d. +1.8 poin; sel berriwayat 15.5% luas; porsi di sel tanpa riwayat 36.7%; top10 9/10, top100 65/100
+   1% luas RECALL SEL: riwayat 6.8% | gabungan 6.3% | tahun lalu 6.3%; lift riwayat (sel-hari) 8.4 [pemecah seri acak: rata-rata 8.4%, 8.3%-8.5%]
+   1% luas: riwayat 8.4% | gabungan 7.7% | spasial 3x3 11.4% | tahun lalu (luas nyata 1.0%) 7.7% [CI95 riwayat 6.2%-12.8%; gabungan 5.6%-11.8%; selisih gabungan-riwayat -1.5 s.d. +0.2 poin; blok mingguan]
+   5% luas RECALL SEL: riwayat 23.2% | gabungan 23.8% | tahun lalu 6.5%; lift riwayat (sel-hari) 6.2
+   5% luas: riwayat 30.9% | gabungan 30.9% | spasial 3x3 32.9% | tahun lalu (luas nyata 1.1%) 7.8%
+   10% luas RECALL SEL: riwayat 42.0% | gabungan 43.0% | tahun lalu 6.5%; lift riwayat (sel-hari) 5.0 [pemecah seri acak: rata-rata 49.8%, 49.7%-49.9%]
+   10% luas: riwayat 49.8% | gabungan 50.4% | spasial 3x3 50.8% | tahun lalu (luas nyata 1.1%) 7.8% [CI95 riwayat 46.8%-52.0%; gabungan 47.7%-52.7%; selisih gabungan-riwayat +0.4 s.d. +1.1 poin; blok mingguan]
+2024: sumber statis disaring 6 sel; sel terbakar uji 1,914; sel-hari 3,197; sel tahun lalu 7,514 (6.24% luas): tangkap 30.1% vs riwayat pada k sama 40.2%; selisih riwayat-tahun lalu pada k sama CI95 +6.5 s.d. +14.1 poin; sel berriwayat 18.0% luas; porsi di sel tanpa riwayat 31.4%; top10 6/10, top100 49/100
+   1% luas RECALL SEL: riwayat 12.0% | gabungan 4.9% | tahun lalu 4.9%; lift riwayat (sel-hari) 14.6 [pemecah seri acak: rata-rata 14.6%, 14.5%-14.6%]
+   1% luas: riwayat 14.6% | gabungan 9.6% | spasial 3x3 8.6% | tahun lalu (luas nyata 1.0%) 9.6% [CI95 riwayat 11.3%-18.1%; gabungan 7.6%-12.1%; selisih gabungan-riwayat -6.9 s.d. -2.8 poin; blok mingguan]
+   5% luas RECALL SEL: riwayat 28.9% | gabungan 18.6% | tahun lalu 18.6%; lift riwayat (sel-hari) 7.3
+   5% luas: riwayat 36.5% | gabungan 23.7% | spasial 3x3 29.8% | tahun lalu (luas nyata 5.0%) 23.7%
+   10% luas RECALL SEL: riwayat 41.9% | gabungan 41.0% | tahun lalu 25.0%; lift riwayat (sel-hari) 5.0 [pemecah seri acak: rata-rata 49.8%, 49.4%-50.6%]
+   10% luas: riwayat 50.3% | gabungan 49.0% | spasial 3x3 49.2% | tahun lalu (luas nyata 6.2%) 30.1% [CI95 riwayat 46.0%-54.3%; gabungan 44.1%-53.8%; selisih gabungan-riwayat -3.1 s.d. +0.8 poin; blok mingguan]
+2025: sumber statis disaring 12 sel; sel terbakar uji 1,811; sel-hari 3,275; sel tahun lalu 1,908 (1.58% luas): tangkap 22.0% vs riwayat pada k sama 24.5%; selisih riwayat-tahun lalu pada k sama CI95 -1.8 s.d. +5.2 poin; sel berriwayat 18.6% luas; porsi di sel tanpa riwayat 32.4%; top10 8/10, top100 60/100
+   1% luas RECALL SEL: riwayat 17.1% | gabungan 11.0% | tahun lalu 11.0%; lift riwayat (sel-hari) 21.9 [pemecah seri acak: rata-rata 22.0%, 21.9%-22.0%]
+   1% luas: riwayat 21.9% | gabungan 15.9% | spasial 3x3 11.8% | tahun lalu (luas nyata 1.0%) 15.9% [CI95 riwayat 18.7%-27.1%; gabungan 11.8%-22.9%; selisih gabungan-riwayat -7.9 s.d. -2.8 poin; blok mingguan]
+   5% luas RECALL SEL: riwayat 34.2% | gabungan 34.8% | tahun lalu 16.7%; lift riwayat (sel-hari) 8.1
+   5% luas: riwayat 40.5% | gabungan 41.5% | spasial 3x3 30.0% | tahun lalu (luas nyata 1.6%) 22.0%
+   10% luas RECALL SEL: riwayat 42.3% | gabungan 44.6% | tahun lalu 16.7%; lift riwayat (sel-hari) 4.9 [pemecah seri acak: rata-rata 50.0%, 49.1%-50.3%]
+   10% luas: riwayat 48.8% | gabungan 51.1% | spasial 3x3 46.5% | tahun lalu (luas nyata 1.6%) 22.0% [CI95 riwayat 43.7%-53.1%; gabungan 46.1%-55.7%; selisih gabungan-riwayat +1.4 s.d. +3.7 poin; blok mingguan]
+Rata-rata recall sel 1%: riwayat 13.0%, gabungan 10.8%, tahun lalu 10.8%; riwayat > tahun lalu (dipotong k) pada 3/5 tahun (sel-hari)
+Rata-rata 1%: riwayat 17.5%, gabungan 16.4%, spasial 7.9%; gabungan > riwayat pada 2/5 tahun; spasial > riwayat 1/5
+Rata-rata recall sel 5%: riwayat 25.9%, gabungan 26.4%, tahun lalu 16.3%; riwayat > tahun lalu (dipotong k) pada 4/5 tahun (sel-hari)
+Rata-rata 5%: riwayat 33.3%, gabungan 33.8%, spasial 26.8%; gabungan > riwayat pada 3/5 tahun; spasial > riwayat 1/5
+Rata-rata recall sel 10%: riwayat 39.5%, gabungan 41.0%, tahun lalu 17.6%; riwayat > tahun lalu (dipotong k) pada 5/5 tahun (sel-hari)
+Rata-rata 10%: riwayat 47.3%, gabungan 49.0%, spasial 45.7%; gabungan > riwayat pada 4/5 tahun; spasial > riwayat 1/5
+Porsi sel-hari uji Agustus-Oktober setelah saring statis: 2021 15.6%, 2022 9.2%, 2023 84.7%, 2024 55.2%, 2025 26.3%
+Porsi sel-hari di sel tanpa riwayat: 31.4%-48.5%
+Prioritas 2026 (aturan riwayat, latih 2019-2025) per provinsi [sel 1% / sel 10%]: West Kalimantan 435/1819; Riau 178/1763; West Sumatra 140/223; Papua 107/521; Central Kalimantan 96/3978; South Sumatra 61/1827; Aceh 55/175; North Sumatra 38/133; South Kalimantan 28/287; Bangka-Belitung Islands 27/118; Jambi 21/972; West Papua 10/55; East Kalimantan 5/100; Lampung 3/56; North Kalimantan 1/5; Riau Islands 0/12; Bengkulu 0/2
+Sumber statis 2026 (latih 2019-2025): 13 sel; di 1% teratas sebelum saring 11, di 10% 13; dua sel teratas sebelum saring: ['-256_10476', '-304_11385'], tersaring: [True, True]
+Jumlah sel 2026: 1% = 1,205 (~1,493 km2), 10% = 12,046; sel terbakar 2025 = 1,810
+Waktu proses: muat+gabung spasial 73 s, evaluasi+bootstrap 45 s (laptop pengguna)
